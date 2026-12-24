@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background: #f3f5f5;
+}
+
+button,
+input {
+    padding: 8px;
+    margin: 4px 0;
+}
+
+.layout {
+    display: flex;
+    gap: 16px;
+}
+
+.box {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 12px;
+    height: 70vh;
+    overflow: auto;
+}
+
+#tree {
+    width: 40%;
+}
+
+#content {
+    width: 60%;
+    white-space: pre-wrap;
+}
+
+.item {
+    cursor: pointer;
+    padding: 4px;
+}
+
+.item:hover {
+    background: #e0f0ee;
+}
+
+.level1 {
+    font-weight: bold;
+}
+
+.level2 {
+    padding-left: 24px;
+}
+
+.level3 {
+    padding-left: 44px;
+    color: #555;
+}
+
+@media (max-width: 700px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    #tree,
+    #content {
+        width: auto;
+        height: 45vh;
+    }
+}

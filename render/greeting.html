@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting page </title>
+</head>
+<body>
+    <p>hello there!</p>
+    <script>
+        window.electronAPI.fetch().then((text) => {
+            const p = document.createElement('p');
+            p.textContent = text;
+            document.body.appendChild(p);
+        });
+    </script>
+</body>
+</html>
